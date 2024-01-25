@@ -1,0 +1,1 @@
+`https://<subdomain>.sharepoint.com/teams/<site name>/_api/site/id`
