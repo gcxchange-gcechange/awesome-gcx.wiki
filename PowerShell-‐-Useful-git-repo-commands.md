@@ -12,3 +12,9 @@
 `git add <filename>`  
 `git commit -m "comments of what you changed"`  
 `git push origin <branch>`  
+
+## Delete branch
+`git branch -d <branch>`
+
+Git will not let you delete the branch you are currently on so you must make sure to checkout a branch that you are NOT deleting. For example: `git checkout main`
+
