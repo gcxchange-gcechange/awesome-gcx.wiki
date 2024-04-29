@@ -4,7 +4,7 @@
 ## Create branch
 `git checkout -b <new branch> <source branch>`
 
-## Switch to existing branch
+## Switch to an existing branch
 `git checkout main`
 
 ## Get latest from remote branch
