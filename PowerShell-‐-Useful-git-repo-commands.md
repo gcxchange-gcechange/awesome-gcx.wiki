@@ -16,6 +16,9 @@
 `git commit -m "comments of what you changed"`  
 `git push origin <branch>`  
 
+## Undo all local changes
+`git reset --hard HEAD^`
+
 ## Delete branch
 `git branch -d <branch>`
 
