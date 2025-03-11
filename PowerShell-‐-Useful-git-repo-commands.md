@@ -16,6 +16,14 @@
 `git commit -m "comments of what you changed"`  
 `git push origin <branch>`  
 
+## Add local to remote repo
+`git status`
+`git init`
+`git remote add origin https://github.com/gcxchange-gcechange/spfx-poc-stats`
+`git add --all`
+`git commit -m "initial commit"`
+`git push origin main`
+
 ## Undo all local changes
 `git reset --hard HEAD^`
 
