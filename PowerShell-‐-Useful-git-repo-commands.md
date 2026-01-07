@@ -4,6 +4,9 @@
 ## Create branch
 `git checkout -b <new branch> <source branch>`
 
+## Switch to new branch and bring over uncommitted changes
+`git switch -c <new branch>`
+
 ## Switch to an existing branch
 `git checkout main`
 
